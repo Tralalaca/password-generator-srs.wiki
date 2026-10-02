@@ -1,8 +1,8 @@
-# Welcome to the password-generator-srs wiki!
+# Добро пожаловать в вики password-generator-srs!
 
-This wiki contains the technical specification for the **Complex Password Generator** application.
+На этой вики-странице представлены технические спецификации приложения **Complex Password Generator**.
 
-## Pages
+## Страницы
 
 * [Home](Home)
 * [Техническое задание](Техническое-задание)
